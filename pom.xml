@@ -134,6 +134,19 @@
             <artifactId>quarkus-test-kafka-companion</artifactId>
             <scope>test</scope>
         </dependency>
+
+        <dependency>
+            <groupId>com.deployagram</groupId>
+            <artifactId>deployagram-annotations-junit5</artifactId>
+            <version>1.2.1</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.deployagram</groupId>
+            <artifactId>deployagram-kafka-interceptors</artifactId>
+            <version>1.1.1</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
